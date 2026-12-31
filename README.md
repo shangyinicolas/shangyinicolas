@@ -16,8 +16,10 @@ takes over.
 - **You can step in.** Interrupt the meeting, question a role or change the decision.
 - **Free to try.** The demo uses scripted roles and a fake broker, with no API key.
 
-It is a personal engineering project for simulated and paper trading only, not
-investment advice.
+It runs on a fake broker, a moomoo paper account or, as an experimental opt-in, a
+real one, where you can lose money. I'm looking for people to
+[help test that](https://github.com/shangyinicolas/ai-trading-room#help-test-it-with-real-money).
+It is a personal engineering project, not investment advice.
 
 **Built with** Python, FastAPI, LangGraph, SQLite, React, TypeScript, Vite and Docker.
 
