@@ -1,27 +1,27 @@
-Greetings, Battle-Brothers! 💀 I am Nicolas Hu, a tech adept on a quest to forge transformative digital experiences for the Omnissiah. 🚀 Delve into my array of techno-tomes, spanning the realms of JavaScript, HTML, CSS, and the dynamic currents of TypeScript.
+# Hi, I'm Nicolas Hu
 
-🌐 Tech Explorer:
-Holder of the Bachelor's Scroll in IT, navigating the ever-shifting battlefield of software development.
+I'm a software developer. These days I build multi-agent LLM applications, mostly
+in Python and TypeScript, and I care about where the model stops and plain code
+takes over.
 
-🔧 Technical Arsenal:
-Embark on a crusade through my code sanctums, where each project stands as a testament to overcoming challenges across diverse technologies.
+## Now building: [AI Trading Room](https://github.com/shangyinicolas/ai-trading-room)
 
-🚀 Passion for Innovation:
-Uncover experimental relics and user-centric applications, meticulously crafted with a fervor for innovation and the Agile doctrines.
+**Thirteen AI roles argue about a stock. You sit at the table. Code has the last word.**
 
-🌟 Beyond Coding:
-Beyond the lines of code, venture into the warp of UI design with Figma and the realms of data visualization using the sacred Power BI.
+[![A demo meeting, from the analysts' reports to the order](https://raw.githubusercontent.com/shangyinicolas/ai-trading-room/main/docs/images/demo.gif)](https://github.com/shangyinicolas/ai-trading-room)
 
-🤝 Collaborator and Communicator:
-A battle-tested believer in collaboration, I champion effective communication and diverse perspectives in every campaign.
+- **Models never place orders.** Every order goes through one gateway that checks
+  hard risk limits in code.
+- **Claims need evidence.** A claim that cites no tool result is dropped.
+- **You can step in.** Interrupt the meeting, question a role or change the decision.
+- **Free to try.** The demo uses scripted roles and a fake broker, with no API key.
 
-⚡ Looking Forward:
-I am actively seeking opportunities aligned with my zeal for crafting innovative solutions and the relentless pursuit of knowledge.
+It is a personal engineering project for simulated and paper trading only, not
+investment advice.
 
-🚀 Let's Conquer Together:
-Open to discussions on the tech frontlines. Explore my repositories, and together, let's forge a legacy of positive impact!
+**Built with** Python, FastAPI, LangGraph, SQLite, React, TypeScript, Vite and Docker.
 
-<!---
-shangyinicolas/shangyinicolas is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+## Get in touch
+
+Questions and ideas about the project are welcome in its
+[issues](https://github.com/shangyinicolas/ai-trading-room/issues).
